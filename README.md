@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/yndarra"><img src="https://visitor-badge.laobi.icu/badge?page_id=yndarra.yndarra&left_text=Profile%20views&left_color=%23555555&right_color=%237F5AF0" /></a>
-  <a href="https://github.com/yndarra?tab=repositories&q=anki"><img src="https://img.shields.io/badge/AnkiWeb-5%20add--ons-2CB67D?style=flat-square&logo=anki&logoColor=white" /></a>
+  <a href="https://github.com/yndarra?tab=repositories&q=anki"><img src="https://img.shields.io/badge/AnkiWeb-6%20add--ons-2CB67D?style=flat-square&logo=anki&logoColor=white" /></a>
   <a href="https://github.com/yndarra?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyndarra&query=public_repos&label=public%20repos&color=7F5AF0&style=flat-square&logo=github" /></a>
 </p>
 
@@ -50,12 +50,14 @@ object Yndarra {
 
 ### 🚀 Featured projects
 
-<!-- Карточки репозиториев (github-readme-stats /api/pin), тёмная тема -->
+<!-- Карточки репозиториев рисует scripts/cards.py (workflow profile.yml → ветка output) -->
 <p align="center">
-  <a href="https://github.com/yndarra/anime-sort"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=yndarra&repo=anime-sort&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
-  <a href="https://github.com/yndarra/anki-duplicate-by-position"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=yndarra&repo=anki-duplicate-by-position&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
-  <a href="https://github.com/yndarra/media-study"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=yndarra&repo=media-study&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
-  <a href="https://github.com/yndarra/obsidian-rainbow-brackets"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=yndarra&repo=obsidian-rainbow-brackets&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
+  <a href="https://github.com/yndarra/claude-shell"><img width="49%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/pin-claude-shell.svg" alt="claude-shell" /></a>
+  <a href="https://github.com/yndarra/media-study"><img width="49%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/pin-media-study.svg" alt="media-study" /></a>
+  <a href="https://github.com/yndarra/anime-sort"><img width="49%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/pin-anime-sort.svg" alt="anime-sort" /></a>
+  <a href="https://github.com/yndarra/vpn-taskbar"><img width="49%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/pin-vpn-taskbar.svg" alt="vpn-taskbar" /></a>
+  <a href="https://github.com/yndarra/obsidian-rainbow-brackets"><img width="49%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/pin-obsidian-rainbow-brackets.svg" alt="obsidian-rainbow-brackets" /></a>
+  <a href="https://github.com/yndarra/anki-duplicate-by-position"><img width="49%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/pin-anki-duplicate-by-position.svg" alt="anki-duplicate-by-position" /></a>
 </p>
 
 <details>
@@ -73,7 +75,7 @@ object Yndarra {
 </details>
 
 <details>
-<summary><b>🧠 Anki add-ons</b> — published on AnkiWeb</summary>
+<summary><b>🧠 Anki add-ons</b> — 8 add-ons, 6 published on AnkiWeb</summary>
 
 | Add-on | AnkiWeb |
 |---|---|
@@ -81,7 +83,10 @@ object Yndarra {
 | [Browse Selected Deck](https://github.com/yndarra/anki-browse-selected-deck) — Browse jumps an open browser to the selected deck | [`1452948121`](https://ankiweb.net/shared/info/1452948121) |
 | [Deck Size Column](https://github.com/yndarra/anki-deck-size-column) — text + media size per deck | [`810671385`](https://ankiweb.net/shared/info/810671385) |
 | [Deck List Column Headers](https://github.com/yndarra/anki-deck-list-headers) — short custom column headers | [`834513701`](https://ankiweb.net/shared/info/834513701) |
+| [Edit In Place](https://github.com/yndarra/anki-edit-in-place) — edit fields right on the card, formulas stay intact | [`1244274740`](https://ankiweb.net/shared/info/1244274740) |
 | [Wrap Long Deck Names](https://github.com/yndarra/anki-wrap-deck-names) — long names wrap instead of stretching | [`1431591599`](https://ankiweb.net/shared/info/1431591599) |
+| [Smooth Deck List](https://github.com/yndarra/anki-smooth-deck-list) — Shift+click and +/- update the deck list without a full redraw | GitHub only |
+| [Note Size Gradient](https://github.com/yndarra/anki-note-size-gradient) — fork of Note Size with gradient colors + crash fix | GitHub only |
 
 </details>
 
@@ -90,6 +95,8 @@ object Yndarra {
 
 | Project | What it does |
 |---|---|
+| [claude-shell](https://github.com/yndarra/claude-shell) | Windows desktop app for Claude Code in the style of the Claude desktop Code tab, several accounts |
+| [vpn-taskbar](https://github.com/yndarra/vpn-taskbar) | Country and city of your external IP on the Windows 11 taskbar, on every monitor |
 | [anime-sort](https://github.com/yndarra/anime-sort) | Config-driven pipeline: local ONNX taggers + multimodal LLMs with multi-provider failover |
 | [anime-vault](https://github.com/yndarra/anime-vault) | Pulls only new pins from private Pinterest boards and batches them for sorting |
 | [media-study](https://github.com/yndarra/media-study) | Cuts video/audio into phrases, frame-accurate editor, clips → Anki cards with translation |
@@ -102,11 +109,11 @@ object Yndarra {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yndarra&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yndarra&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/stats.svg" alt="GitHub stats" />
+  <img height="180" src="https://raw.githubusercontent.com/yndarra/yndarra/output/cards/langs.svg" alt="Most used languages" />
 </p>
 
-<!-- Змейка, поедающая клетки активности: генерируется workflow .github/workflows/snake.yml в ветку output -->
+<!-- Змейка, поедающая клетки активности: генерируется workflow .github/workflows/profile.yml в ветку output -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yndarra/yndarra/output/github-snake-dark.svg" />

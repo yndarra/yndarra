@@ -1,0 +1,41 @@
+# Раз в сутки (и при пуше/вручную) собирает картинки для README:
+# змейку по графику активности и свои карточки проектов/статистики
+# (scripts/cards.py), затем кладёт всё в ветку output — README берёт оттуда
+name: Generate profile assets
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      # Карточки без внешних сервисов (публичный github-readme-stats часто 503)
+      - name: Render cards
+        run: python3 scripts/cards.py dist/cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Публикуем папку dist в отдельную ветку output
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
