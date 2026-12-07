@@ -1,0 +1,18 @@
+{
+  "header": "https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&text=yndarra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Python%20%C2%B7%20Kotlin%20%C2%B7%20simulations%20%C2%B7%20tools%20I%20actually%20use&descAlignY=58&descSize=16",
+  "footer": "https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=110&section=footer",
+  "typing": "https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2CB67D&center=true&vCenter=true&width=620&lines=Building+Anki+add-ons+and+study+tools;Simulating+traffic%2C+fire+and+fluids+in+NumPy;Sorting+60k%2B+anime+arts+with+ONNX+%2B+LLMs;Writing+an+offline-first+TODO+app+in+Kotlin",
+  "badge-ankiweb": "https://img.shields.io/badge/AnkiWeb-6%20add--ons-2CB67D?style=flat-square&logo=anki&logoColor=white",
+  "badge-repos": "https://img.shields.io/badge/public%20repos-{public_repos}-7F5AF0?style=flat-square&logo=github",
+  "skills": "https://skillicons.dev/icons?i=python,kotlin,ts,java,cpp,js,html,css,electron,androidstudio,git,github,githubactions,vscode,idea,obsidian,windows&perline=17",
+  "lib-numpy": "https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white",
+  "lib-scipy": "https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white",
+  "lib-matplotlib": "https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white",
+  "lib-simpy": "https://img.shields.io/badge/SimPy-4B8BBE?style=for-the-badge&logo=python&logoColor=white",
+  "lib-onnx": "https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white",
+  "lib-qt": "https://img.shields.io/badge/Qt%20%2F%20PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white",
+  "lib-compose": "https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white",
+  "lib-room": "https://img.shields.io/badge/SQLite%20%2F%20Room-003B57?style=for-the-badge&logo=sqlite&logoColor=white",
+  "lib-ffmpeg": "https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white",
+  "lib-electron": "https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white"
+}

@@ -4,6 +4,8 @@
 генерируются здесь: GitHub Action раз в сутки запускает скрипт, берёт данные
 через GraphQL API (токен GITHUB_TOKEN) и кладёт SVG в ветку output.
 
+Ещё скачивает копии статичных картинок из mirror.json (см. mirror()).
+
 Запуск локально:  GITHUB_TOKEN=$(gh auth token) python scripts/cards.py out/cards
 Только стандартная библиотека — на раннере ничего ставить не нужно.
 """
@@ -199,10 +201,38 @@ def langs_card(repos, top=8):
     return frame(w, max(h, 195), "\n".join(parts))
 
 
+def mirror(out, public_repos):
+    """Скачивает статичные картинки README (бейджи, шапка, иконки) из mirror.json.
+
+    Прокси GitHub (camo) часто не дожидается shields.io/vercel и отдаёт 504,
+    поэтому README берёт копии из ветки output. Если хоть одна не скачалась —
+    падаем: тогда шаг публикации не выполнится и в output останутся вчерашние.
+    """
+    urls = json.loads((Path(__file__).parent / "mirror.json").read_text(encoding="utf-8"))
+    out.mkdir(parents=True, exist_ok=True)
+    for name, url in urls.items():
+        url = url.replace("{public_repos}", str(public_repos))
+        for attempt in range(4):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": USER})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    data = r.read()
+                if b"<svg" not in data[:2000]:
+                    raise ValueError("not an SVG")
+                (out / f"{name}.svg").write_bytes(data)
+                break
+            except Exception as e:
+                print(f"{name}: attempt {attempt + 1} failed: {e}")
+        else:
+            raise SystemExit(f"could not mirror {name}")
+
+
 def main():
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "cards")
     out.mkdir(parents=True, exist_ok=True)
     user = graphql(os.environ["GITHUB_TOKEN"])
+    # Копии картинок кладём рядом: dist/cards → dist/mirror
+    mirror(out.parent / "mirror", user["repositories"]["totalCount"])
     repos = user["repositories"]["nodes"]
     by_name = {r["name"]: r for r in repos}
 

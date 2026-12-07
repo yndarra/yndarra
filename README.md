@@ -1,17 +1,17 @@
-<!-- Шапка: волна-градиент с ником (capsule-render генерирует SVG на лету) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&text=yndarra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Python%20%C2%B7%20Kotlin%20%C2%B7%20simulations%20%C2%B7%20tools%20I%20actually%20use&descAlignY=58&descSize=16" />
+<!-- Картинки — копии из ветки output (оригиналы в scripts/mirror.json, обновляет workflow profile.yml) -->
+<img width="100%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/header.svg" />
 
 <!-- Печатающаяся строка (readme-typing-svg) -->
 <p align="center">
   <a href="https://github.com/yndarra">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2CB67D&center=true&vCenter=true&width=620&lines=Building+Anki+add-ons+and+study+tools;Simulating+traffic%2C+fire+and+fluids+in+NumPy;Sorting+60k%2B+anime+arts+with+ONNX+%2B+LLMs;Writing+an+offline-first+TODO+app+in+Kotlin" alt="Typing SVG" />
+    <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/typing.svg" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/yndarra"><img src="https://visitor-badge.laobi.icu/badge?page_id=yndarra.yndarra&left_text=Profile%20views&left_color=%23555555&right_color=%237F5AF0" /></a>
-  <a href="https://github.com/yndarra?tab=repositories&q=anki"><img src="https://img.shields.io/badge/AnkiWeb-6%20add--ons-2CB67D?style=flat-square&logo=anki&logoColor=white" /></a>
-  <a href="https://github.com/yndarra?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyndarra&query=public_repos&label=public%20repos&color=7F5AF0&style=flat-square&logo=github" /></a>
+  <a href="https://github.com/yndarra?tab=repositories&q=anki"><img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/badge-ankiweb.svg" /></a>
+  <a href="https://github.com/yndarra?tab=repositories"><img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/badge-repos.svg" /></a>
 </p>
 
 ---
@@ -31,19 +31,20 @@ object Yndarra {
 ### 🛠 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,kotlin,java,cpp,js,html,css,androidstudio,git,github,githubactions,vscode,idea,obsidian,windows&perline=15" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/skills.svg" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/SimPy-4B8BBE?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qt%20%2F%20PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite%20%2F%20Room-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-numpy.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-scipy.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-matplotlib.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-simpy.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-onnx.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-qt.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-compose.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-electron.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-room.svg" />
+  <img src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/lib-ffmpeg.svg" />
 </p>
 
 ---
@@ -121,4 +122,4 @@ object Yndarra {
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=110&section=footer" />
+<img width="100%" src="https://raw.githubusercontent.com/yndarra/yndarra/output/mirror/footer.svg" />
