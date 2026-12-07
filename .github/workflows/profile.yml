@@ -17,7 +17,15 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
+      # Карточки без внешних сервисов (публичный github-readme-stats часто 503).
+      # Идут ДО змейки: snk работает в docker от root и создаёт dist,
+      # в который потом обычному пользователю раннера уже не записать
+      - name: Render cards
+        run: python3 scripts/cards.py dist/cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: Platane/snk@v3
         with:
@@ -25,12 +33,6 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      # Карточки без внешних сервисов (публичный github-readme-stats часто 503)
-      - name: Render cards
-        run: python3 scripts/cards.py dist/cards
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # Публикуем папку dist в отдельную ветку output
       - uses: crazy-max/ghaction-github-pages@v4
