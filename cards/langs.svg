@@ -1,0 +1,28 @@
+<svg width="300" height="195" viewBox="0 0 300 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+  .desc { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+  .stat { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+  .lang { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+</style>
+<rect x="0.5" y="0.5" rx="4.5" width="299" height="194" fill="#1a1b27"/>
+<text x="25" y="35" class="header">Most used languages</text>
+<mask id="bar"><rect x="25" y="55" width="250" height="8" rx="4" fill="#fff"/></mask>
+<g mask="url(#bar)"><rect x="25.00" y="55" width="143.32" height="8" fill="#3572A5"/><rect x="168.32" y="55" width="57.91" height="8" fill="#f1e05a"/><rect x="226.23" y="55" width="31.54" height="8" fill="#3178c6"/><rect x="257.76" y="55" width="13.91" height="8" fill="#663399"/><rect x="271.68" y="55" width="1.45" height="8" fill="#e34c26"/><rect x="273.13" y="55" width="0.96" height="8" fill="#C1F12E"/><rect x="274.08" y="55" width="0.71" height="8" fill="#5B2063"/><rect x="274.80" y="55" width="0.15" height="8" fill="#15dcdc"/></g>
+<circle cx="30" cy="84" r="5" fill="#3572A5"/>
+<text x="41" y="88" class="lang">Python 57.3%</text>
+<circle cx="165" cy="84" r="5" fill="#f1e05a"/>
+<text x="176" y="88" class="lang">JavaScript 23.2%</text>
+<circle cx="30" cy="108" r="5" fill="#3178c6"/>
+<text x="41" y="112" class="lang">TypeScript 12.6%</text>
+<circle cx="165" cy="108" r="5" fill="#663399"/>
+<text x="176" y="112" class="lang">CSS 5.6%</text>
+<circle cx="30" cy="132" r="5" fill="#e34c26"/>
+<text x="41" y="136" class="lang">HTML 0.6%</text>
+<circle cx="165" cy="132" r="5" fill="#C1F12E"/>
+<text x="176" y="136" class="lang">Batchfile 0.4%</text>
+<circle cx="30" cy="156" r="5" fill="#5B2063"/>
+<text x="41" y="160" class="lang">Gherkin 0.3%</text>
+<circle cx="165" cy="156" r="5" fill="#15dcdc"/>
+<text x="176" y="160" class="lang">VBScript 0.1%</text>
+</svg>
